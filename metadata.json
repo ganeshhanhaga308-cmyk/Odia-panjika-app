@@ -1,0 +1,6 @@
+{
+  "name": "Odia Panjika Calendar",
+  "description": "A bilingual Odia and English calendar showcasing Odia and Indian festivals, Sankranti, Ekadashi, Purnima, Odia months, dates, and customizable personal events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
